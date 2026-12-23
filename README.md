@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Bahasa Dart">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform utama Android">
   <img src="https://img.shields.io/badge/Versi-1.0.0-0757D8?style=flat-square" alt="Versi proyek 1.0.0">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-MIT-1F9D55?style=flat-square" alt="Kode sumber berlisensi MIT"></a>
 </p>
 
 <p align="center">
@@ -219,11 +220,17 @@ Proyek pembelajaran **Pendidikan Teknologi Informasi, FKIP, Universitas Lampung*
 | Raehan | 2413025033 |
 | Anissa Vika Anandari | 2413025005 |
 
+## Lisensi
+
+Kode sumber COMPI 3D dirilis di bawah [Lisensi MIT](LICENSE).
+
+Copyright © 2026 Muhammad Alnido Gavincy, Raehan, Anissa Vika Anandari.
+
+Lisensi MIT hanya mencakup kode sumber buatan tim, **tidak** mencakup aset pihak ketiga seperti model 3D, audio, dan font di folder `assets/`.
+
 ## Kredit dan penggunaan aset
 
 Model 3D, audio, font, serta ilustrasi memiliki sumber dan ketentuan penggunaan masing-masing. Sebelum menggunakan ulang atau mendistribusikan aset, periksa [kredit model](assets/models/CREDITS.md), [kredit audio](assets/audio/CREDITS.md), [lisensi font](assets/fonts/OFL.txt), [lisensi Acme](assets/fonts/Acme-OFL.txt), dan dokumentasi aset terkait. Beberapa model memiliki pembatasan penggunaan nonkomersial.
-
-Repositori ini belum menyertakan lisensi umum untuk kode sumber. Ketersediaan kode di GitHub tidak otomatis memberikan izin penggunaan ulang tanpa batas.
 
 ---
 
